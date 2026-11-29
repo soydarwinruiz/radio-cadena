@@ -1,0 +1,23 @@
+RADIO CADENA PARA WINDOWS
+
+Extrae todo el ZIP en una carpeta y abre Radio Cadena.cmd con doble clic.
+La cabina se abre en tu navegador predeterminado. Usa una sola pestaña de
+Radio Cadena y el mismo perfil de navegador para conservar tu biblioteca.
+Mantén la consola, la pestaña y el equipo activos mientras emites.
+
+1. En Biblioteca local, importa tus canciones, tonos y cuñas.
+   Cada archivo se identifica por su nombre. Si importas otro con el mismo
+   nombre, el nuevo audio reemplaza al anterior.
+2. Para emitir música, marca las canciones y pulsa Reproducir selección
+   aleatoria. Puedes dejar las cuñas sin marcar y usarlas en los horarios.
+3. En Programación semanal, selecciona la acción, la hora, los días y
+   el audio. Guarda un horario por cada hora de emisión que necesites.
+4. Pulsa Activar programación al abrir la cabina. Los horarios siguen
+   la hora local del equipo. Los eventos del mismo minuto se emiten en
+   el orden en que los guardaste.
+5. Para escuchar YouTube, pega un enlace de lista de reproducción.
+   Requiere internet. El reproductor de YouTube gestiona los anuncios.
+
+Para salir, cierra la pestaña y la consola. El navegador guarda los
+horarios y audios en este equipo. Si borras los datos del sitio, se
+eliminarán también los horarios y los audios importados.
